@@ -1,4 +1,4 @@
-![GR0YZ · Windows / Minecraft / Dev Tools](banner-studio.svg)
+![GR0YZ · Windows / Minecraft / Dev Tools](banner-groyz.svg)
 
 Привет, я **GR0YZ**. Делаю утилиты для Windows, лаунчер для Minecraft и инструменты для разработчиков.
 
