@@ -1,4 +1,7 @@
-![GR0YZ · Windows / Minecraft / Dev Tools](banner-groyz.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/groyz-still.webp">
+  <img width="100%" src="assets/groyz-hologram.webp" alt="GR0YZ · Windows / Minecraft / Dev Tools">
+</picture>
 
 Привет, я **GR0YZ**. Делаю утилиты для Windows, лаунчер для Minecraft и инструменты для разработчиков.
 
