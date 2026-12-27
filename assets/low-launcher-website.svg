@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="144" viewBox="0 0 1200 144" role="img" aria-labelledby="name description">
+<title id="name">Сайт LOW Launcher — www.lowlauncher.ru</title><desc id="description">Открыть сайт проекта LOW Launcher</desc>
+<defs><linearGradient id="background" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#181a31"/><stop offset=".58" stop-color="#111725"/><stop offset="1" stop-color="#191b34"/></linearGradient><radialGradient id="glow"><stop stop-color="#7f63c9" stop-opacity=".26"/><stop offset="1" stop-color="#7f63c9" stop-opacity="0"/></radialGradient><pattern id="stars" width="57" height="41" patternUnits="userSpaceOnUse"><circle cx="7" cy="8" r="1" fill="#b9a7ef" opacity=".22"/><circle cx="38" cy="31" r=".7" fill="#b9a7ef" opacity=".3"/></pattern><clipPath id="frame"><rect x="1" y="1" width="1198" height="142" rx="26"/></clipPath></defs>
+<style>@media (prefers-reduced-motion: reduce){.motion{display:none}}</style>
+<rect x="1" y="1" width="1198" height="142" rx="26" fill="url(#background)" stroke="#443c68" stroke-width="2"/>
+<g clip-path="url(#frame)"><rect x="785" width="415" height="144" fill="url(#stars)"/><circle cx="84" cy="74" r="116" fill="url(#glow)"/><path d="M845 113 902 94 944 109 1007 76 1071 96 1139 60 1200 83V144H845Z" fill="#302b50" opacity=".35"/><path d="M850 125 907 111 962 122 1015 95 1082 110 1147 89 1200 112V144H850Z" fill="#292b48" opacity=".5"/></g>
+<circle cx="90" cy="73" r="53" fill="#211e38" stroke="#8471c7" stroke-opacity=".55" stroke-width="1.5"/>
+<g><path d="M90 31 126 72 90 114 54 72Z" fill="#977cde" stroke="#ded0fc" stroke-width="1.5"/><path d="M90 31V114L54 72Z" fill="#604c9e"/><path d="M90 31 105 72 90 114 76 72Z" fill="#d2bfff"/><path d="M54 72H126M90 31V114" stroke="#d3c3fa" stroke-width="1.4" opacity=".7"/></g>
+<path class="motion" d="M133 27v18m-9-9h18" stroke="#dfd0fb" stroke-width="2.3" stroke-linecap="round"><animate attributeName="opacity" values=".25;1;.25" dur="3.8s" repeatCount="indefinite"/></path>
+<text x="169" y="49" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="600" fill="#c6b7f4">Сайт LOW Launcher</text>
+<text x="167" y="100" font-family="Arial, Helvetica, sans-serif" font-size="43" font-weight="700" fill="#f3f0ff">www.lowlauncher.ru</text>
+<rect x="1008" y="43" width="142" height="58" rx="18" fill="#63539d" fill-opacity=".29" stroke="#8e7bd2" stroke-width="1.4"/>
+<text x="1043" y="79" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="600" fill="#e0d5ff">Сайт</text><path d="M1117 65h13v13m-13 0 13-13" fill="none" stroke="#d4c7f7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
